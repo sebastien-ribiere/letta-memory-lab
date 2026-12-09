@@ -31,8 +31,8 @@ The explicit condition uses a natural-language request to store a fact, not the 
 
 For native collective memory, use Letta Cloud shared repositories. Give a fresh donor agent a unique synthetic convention, attach a dedicated repository with write permission, and have it publish the knowledge. Verify the repository commit before attaching it read-only to a separate fresh recipient. Compare against a third, isolated control agent using the same evaluation prompt. Verify that neither recipient nor control has donor conversation history, and that only the recipient can read the shared repository. Inspect the read trace and exact commit. Do not reuse the EXP-01 agents. See the [Agent SDK reference](https://docs.letta.com/agent-sdk/reference).
 
-This experiment is not automated or executed yet; a local Git-sharing variant must be reported separately from native shared memory.
+The native Cloud experiment was not executed. A local Git-sharing variant was executed and is reported separately in [REPORT.md](../REPORT.md).
 
 ## Status
 
-The score/parser and a synthetic CLI stub were checked locally. A real Letta CLI/provider run is still required. Synthetic checks are not experimental findings.
+The original smoke runner was executed against Letta Code. The explicit learning write was denied in headless mode; the three evaluation responses were identical and the scoring logic masked profile results behind the name check. The runner is not yet a qualified comparative benchmark. See the [actual manual protocols](manual-protocol.md) and [observations and limitations](../REPORT.md).
