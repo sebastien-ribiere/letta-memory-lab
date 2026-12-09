@@ -46,7 +46,7 @@ This repository is intended to accompany a forthcoming technical article on the 
 
 ## Status
 
-Experimental design in progress. No experiments have been executed and no results are claimed.
+Four qualitative experiments were conducted on 2026-12-09 with Letta Code v0.34.98, local backend, and Claude Sonnet 5.5. See [the report](REPORT.md) and [manual reproduction instructions](experiments/manual-protocol.md). The automated runner remains a diagnostic smoke test, not a qualified comparative benchmark. No statistical generalization is claimed.
 
 ## References
 
